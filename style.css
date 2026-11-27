@@ -1,0 +1,150 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #000;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    position: relative;
+}
+
+#creatureCanvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    touch-action: none;
+}
+
+.interface {
+    position: fixed;
+    inset: 0;
+    z-index: 5;
+    pointer-events: none;
+}
+
+.top {
+    position: absolute;
+    top: 25px;
+    left: 30px;
+    right: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.logo-icon {
+    color: #ed65ff;
+    font-size: 20px;
+    margin-right: 8px;
+}
+
+.live {
+    color: #777;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.live-dot {
+    display: inline-block;
+    height: 7px;
+    width: 7px;
+    background: #00ff9d;
+    border-radius: 50%;
+    margin-right: 8px;
+    box-shadow: 0 0 12px #00ff9d;
+}
+
+.bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 30px;
+    right: 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.instruction {
+    color: #666;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+button {
+    pointer-events: auto;
+    cursor: pointer;
+
+    background: #080808;
+    color: #ccc;
+
+    border: 1px solid #333;
+    border-radius: 30px;
+
+    padding: 11px 18px;
+    font-size: 9px;
+    letter-spacing: 1px;
+
+    transition: .3s;
+}
+
+button:hover {
+    border-color: #ed65ff;
+    color: white;
+    box-shadow: 0 0 15px #ed65ff55;
+}
+
+@media(max-width: 600px) {
+
+    .top {
+        top: 16px;
+        left: 15px;
+        right: 15px;
+    }
+
+    .bottom {
+        bottom: 16px;
+        left: 15px;
+        right: 15px;
+    }
+
+    .logo {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .live {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .instruction {
+        max-width: 170px;
+        line-height: 1.6;
+        font-size: 7px;
+    }
+
+    button {
+        padding: 9px 12px;
+        font-size: 8px;
+    }
+}
